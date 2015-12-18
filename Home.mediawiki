@@ -1,4 +1,4 @@
-'''S'''ource '''E'''ditor '''MAX'''imizer is Lazarus IDE plugin that forces Source Editor to be maximized under the IDE main bar.
+'''S'''ource '''E'''ditor '''MAX'''imizer is [http://www.lazarus-ide.org Lazarus IDE] plugin that forces Source Editor to be maximized under the IDE main bar.
 
 The plugin is designed to mimic Delphi 7 UI and prevent to key IDE windows from overlapping each other, without using any kind of docking. Docking is available these days for Lazarus IDE, thus you might not want to use the package at all.
 
